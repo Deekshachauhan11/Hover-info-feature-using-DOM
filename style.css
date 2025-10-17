@@ -63,6 +63,7 @@ section .box {
   gap: 1rem;
   padding: 0.6rem;
   box-shadow: 0.5rem 0.2rem 40px rgb(127, 126, 126);
+  display: none;
 }
 section .box .icon {
   text-align: end;
